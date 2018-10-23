@@ -1,5 +1,3 @@
-# Roller
-
 **Projektansvarig**
 * Tom Olsson
 
