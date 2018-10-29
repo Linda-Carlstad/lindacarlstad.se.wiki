@@ -2,7 +2,7 @@
 * [Tom Olsson](https://github.com/TomOlsson)
 
 **Grafiker**
-* Caroline Lindström
+* [Caroline Lindström](https://github.com/CarolineLind)
 
 **Front-end**
 * [Fatima Muhel](https://github.com/FatimaMuhel)
