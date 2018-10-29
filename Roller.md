@@ -2,7 +2,7 @@
 * Tom Olsson
 
 **Grafiker**
-
+* Caroline Lindström
 **Front-end**
 * Fatima Muhel
 * Marcus Johansson
