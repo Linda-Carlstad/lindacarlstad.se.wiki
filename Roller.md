@@ -1,17 +1,17 @@
 **Projektansvarig**
-* Tom Olsson
+* [Tom Olsson](https://github.com/TomOlsson)
 
 **Grafiker**
 * Caroline Lindström
 
 **Front-end**
-* Fatima Muhel
-* Marcus Johansson
+* [Fatima Muhel](https://github.com/FatimaMuhel)
+* [Marcus Johansson](https://github.com/Mackeboi)
 
 **Back-end**
-* Tom Olsson
-* Andreas Hortlund
+* [Tom Olsson](https://github.com/TomOlsson)
+* [Andreas Hortlund](https://github.com/Hortlund)
 * Oscar Andersson
 
 **Fullstack**
-* Felix Wetell
+* [Felix Wetell](https://github.com/felixwetell)
