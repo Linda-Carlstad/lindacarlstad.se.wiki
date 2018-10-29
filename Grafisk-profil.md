@@ -1,4 +1,4 @@
-Primärfärg: #99182C
+Primärfärg: #99182C <br>
 Sekundärfärg: #
 Accentfärg: #
 Accentfärg2: #
