@@ -7,9 +7,11 @@
 ## Accentfärg:
 #C9BC73
 
-## Alternativ accentfärg:
-
-
 ## Specialfärg: 
+#12DE0C
+
+## Basfärger
+#FFF
+#000
 
 ## Font
