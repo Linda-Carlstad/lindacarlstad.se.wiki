@@ -16,9 +16,11 @@
 
 ## Basfärger
 
-#FFF
+#343a40
 
 #000
+
+#FFF
 
 ## Font
 
