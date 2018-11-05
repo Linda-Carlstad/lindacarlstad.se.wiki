@@ -1,10 +1,10 @@
 ## Primärfärg: 
 
-#99182C ()
+#660023
  
 ## Sekundärfärg:
 
-#343A40
+#5F021F
 
 ## Accentfärg:
 
@@ -21,3 +21,7 @@
 #000
 
 ## Font
+
+
+## Textfärg
+
