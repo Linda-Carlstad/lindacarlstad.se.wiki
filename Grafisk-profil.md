@@ -24,6 +24,7 @@
 
 ## Font
 
+Times New Roman
 
 ## Textfärg
 
