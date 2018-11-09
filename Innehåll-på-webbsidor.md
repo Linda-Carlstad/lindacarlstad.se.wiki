@@ -1,4 +1,4 @@
-## Startsida - Menyval 1
+## Startsida
 
 * Carousel med bildspel
 * Bli medlem länk 
@@ -11,7 +11,7 @@
 
 ## 
 
-## Föreningen / Om oss - Menyval 2
+## Föreningen / Om oss
 
 * Information om föreningen
 
@@ -19,13 +19,13 @@
 
 ##
 
-## Nyheter - Menyval 3
+## Nyheter
 
 * Integrerat med facebook-flöde
 
 ##
 
-## Webbshop - Menyval 4
+## Webbshop
 
 * Länk till extern sida
 
@@ -33,7 +33,7 @@
 
 ##
 
-## Tentor - Menyval 5
+## Tentor
 
 * Länk till tentaportalen
 
