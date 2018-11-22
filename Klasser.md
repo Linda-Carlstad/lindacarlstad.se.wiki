@@ -13,3 +13,4 @@
 * Kurskod (string)
 * Dokument (blob)
 * Verifierad (boolean)
+* User_id (integer)
