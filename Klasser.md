@@ -12,4 +12,4 @@
 * Namn (string)
 * Kurskod (string)
 * Dokument (blob)
-* Verifiera (boolean)
+* Verifierad (boolean)
