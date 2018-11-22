@@ -1,7 +1,7 @@
 ## User
 * Id
 * Namn (string)
-* Id-nummer (string?)
+* Id-nummer (string)
 * Verifierad (boolean)
 * Email (email)
 * Lösenord (string)
