@@ -7,6 +7,7 @@
 **Front-end**
 * [Fatima Muhel](https://github.com/FatimaMuhel)
 * [Marcus Johansson](https://github.com/Mackeboi)
+* [Rasmus Björklund](https://github.com/RasmusBjorklund)
 
 **Back-end**
 * [Tom Olsson](https://github.com/TomOlsson)
