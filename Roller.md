@@ -1,18 +1,15 @@
-**Projektansvarig**
-* [Tom Olsson](https://github.com/TomOlsson)
+### Projektansvarig
+* [Felix Wetell](https://github.com/felixwetell)
 
-**Grafiker**
-* [Caroline Lindström](https://github.com/CarolineLind)
-
-**Front-end**
+### **Front-end**
 * [Fatima Muhel](https://github.com/FatimaMuhel)
 * [Marcus Johansson](https://github.com/Mackeboi)
 * [Rasmus Björklund](https://github.com/RasmusBjorklund)
 
-**Back-end**
+### **Back-end**
 * [Tom Olsson](https://github.com/TomOlsson)
 * [Andreas Hortlund](https://github.com/Hortlund)
 * [Oscar Andersson](https://github.com/oscar230)
 
-**Fullstack**
+### **Fullstack**
 * [Felix Wetell](https://github.com/felixwetell)
