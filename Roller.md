@@ -6,6 +6,7 @@
 * [Fatima Muhel](https://github.com/FatimaMuhel)
 * [Marcus Johansson](https://github.com/Mackeboi)
 * [Rasmus Björklund](https://github.com/RasmusBjorklund)
+* [Jonathan Lång](https://github.com/jonathanlaang)
 
 ### **Back-end**
 * [Tom Olsson](https://github.com/TomOlsson)
@@ -14,4 +15,4 @@
 
 ### **Fullstack**
 * [Felix Wetell](https://github.com/felixwetell)
-* [Felix Wetell](https://github.com/SpwaN)
+* [Kevin Berling](https://github.com/SpwaN)
