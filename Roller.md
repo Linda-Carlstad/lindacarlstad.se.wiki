@@ -12,7 +12,7 @@
 * [Tom Olsson](https://github.com/TomOlsson)
 * [Andreas Hortlund](https://github.com/Hortlund)
 * [Oscar Andersson](https://github.com/oscar230)
-* [Oscar Alfredsson](https://github.com/Alfredsson418)
+* [Oskar Alfredsson](https://github.com/Alfredsson418)
 
 
 ### **Fullstack**
