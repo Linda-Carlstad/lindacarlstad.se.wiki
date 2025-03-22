@@ -1,5 +1,6 @@
 ### Projektansvarig
 * [Felix Wetell](https://github.com/felixwetell)
+* [Erik Reider](https://github.com/ErikReider)
 
 ### **Front-end**
 * [Fatima Muhel](https://github.com/FatimaMuhel)
@@ -13,3 +14,4 @@
 
 ### **Fullstack**
 * [Felix Wetell](https://github.com/felixwetell)
+* [Felix Wetell](https://github.com/SpwaN)
